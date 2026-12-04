@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class PowerUpManager : MonoBehaviour
 {
-    [SerializeField] private float scaleMultiplier = 1.5f;
+    [SerializeField] private float scaleMultiplier = 1.5f; 
     [SerializeField] private float scaleDuration = 2.5f;
     [SerializeField] private float animationDuration = 0.15f;
 
@@ -11,13 +11,14 @@ public class PowerUpManager : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            //deshabilatmos el collider y el sprite del powerup
-            GetComponent<Collider2D>().enabled = false;
+            //disable the collider and sprite renderer of the power-up object
+            GetComponent<Collider2D>().enabled = false; 
             transform.GetChild(0).GetComponent<SpriteRenderer>().enabled = false;
-
-            StartCoroutine(ScalePlayer(other.transform)); 
-        }
-    }
+            
+            //Start the scaling coroutine
+            StartCoroutine(ScalePlayer(other.transform));            
+        }        
+    }    
 
     private IEnumerator ScalePlayer(Transform player)
     {
@@ -60,8 +61,11 @@ public class PowerUpManager : MonoBehaviour
         }
 
         player.localScale = originalScale;
+        gameObject.SetActive(false);
+        
+    }    
 
-        // Destroy the power-up
-        Destroy(gameObject);
-    }  
+
+
+
 }

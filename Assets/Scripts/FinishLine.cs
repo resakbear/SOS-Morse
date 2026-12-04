@@ -6,14 +6,16 @@ public class FinishLine : MonoBehaviour
 
     // Reference to the particle system
     [SerializeField] private ParticleSystem finishParticles; 
-    [SerializeField] private AudioClip finishSound; // Reference to the finish sound effect
-    AudioSource audioSource; // Reference to the AudioSource component
+    
+    [SerializeField] private AudioClip finishSound; 
+
+    AudioSource audioSource;
 
     void Start()
     {
-        // Get the AudioSource component attached to this GameObject
         audioSource = GetComponent<AudioSource>();
     }
+
     // This method is called when another collider enters the trigger
     void OnTriggerEnter2D(Collider2D other)
     {

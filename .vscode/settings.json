@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "PUE_SnowSurfer2D.slnx"
+    "dotnet.defaultSolution": "SOS_MORSE.slnx"
 }
