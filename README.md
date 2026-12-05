@@ -94,14 +94,32 @@ Listen carefully! It might be your only warning before the walrus catches you!
 ## 📸 Screenshots
 
 ### Main Menu
+<<<<<<< HEAD
+=======
+![Main Menu](Screenshots/MainMenu.jpg)
+>>>>>>> 309240c (Add game screenshots and update README)
 
 ### Character Selection
+![Character Selection](Screenshots/character-selection.jpg)
 
 ### Credits
+<<<<<<< HEAD
+=======
+![Credits](Screenshots/Credits.jpg)
+>>>>>>> 309240c (Add game screenshots and update README)
 
 ### Gameplay
+![Gameplay](Screenshots/Gameplay.jpg)
+
+<<<<<<< HEAD
+### Power-ups & Collectibles
+=======
+### Gameplay – Walrus Chase
+![Gameplay 2](Screenshots/Gameplay2.jpg)
 
 ### Power-ups & Collectibles
+![Power-ups](Screenshots/PowerUps.jpg)
+>>>>>>> 309240c (Add game screenshots and update README)
 
 ## 🛠️ Built With
 
@@ -128,4 +146,8 @@ The project explores arcade gameplay mechanics, character selection, physics-bas
 
 Thanks for checking out **S.O.S. MORSE – The Walrus Attack!**
 
+<<<<<<< HEAD
 🦭❄️ Keep running, keep jumping and don't let the walrus catch you! 🦀
+=======
+🦭❄️ Keep running, keep jumping and don't let the walrus catch you! 🦀
+>>>>>>> 309240c (Add game screenshots and update README)
